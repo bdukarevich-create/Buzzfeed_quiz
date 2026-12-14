@@ -50,18 +50,57 @@ std::cout<<R"(Question 5: How do you take notes in class?
               a) Neat bullet points with highlighting
               b) It looks like an alien language, but you swear you can read it
               c) Snap a blurry picture and never think of it again)"<<"\n";
+std::cin>>ans;
+if (ans== 'a'||ans=='A') {sre +=1;}
+else if (ans=='b' || ans== 'B') {sre +=2;}
+else {sre +=3;}
+std::cout<<R"(Question 6: What is your school lunch strategy?
+              a) I pack a balanced lunch from home
+              b) I grab whatever mystery slop the school cafetria is serving
+              c) I just run on air and caffeine)"<<"\n";
+              std::cin>>ans;
+              if (ans=='a' || ans== 'A') {sre +=1;}
+              else if (ans=='b' || ans== 'B') {sre +=2;} 
+              else {sre +=3;}
+std::cout<<R"(Question 7: The fire alarm goes off during the worst class of the day. You:
+              a) Calmly line up in a single file and exit the building
+              b) Sprint to the door like a maniac
+              c) Celebrate like you just won the world cup)"<<"\n";
+              std::cin>>ans;
+              if (ans=='a'|| ans== 'A') {sre +=1;}
+              else if (ans=='b' || ans=='B') {sre +=2;}
+              else {sre+=3;}
+std::cout<<R"(Question 8: Someone asks to borrow a pencil from you. What happens.
+              a)I hand them a freshly sharpened #2 pencil
+              b)Ive got nothing to lend
+              c)I am the one asking for the pencil)"<<"\n";
+              std::cin>>ans;
+              if(ans=='a' || ans== 'A') {sre +=1;}
+              else if (ans=='b'|| ans== 'B') {sre +=2;}
+              else {sre+=3;}
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+std::cout<<R"(Question 9: It is sunday night at 22:30. What are you doing?
+              a) Going to sleep early to start the week refreshed
+              b) Staring at a blank document wondering how fast you can write a 1000 word essay
+              c) Scrolling while pretending homework dosen't exist)"<<"\n";
+              std::cin>>ans;
+              if(ans=='a' || ans== 'A') {sre +=1;}
+              else if (ans=='b' || ans=='A') {sre +=2;}
+              else {sre+=3;} 
+std::cout<<R"(And finally, question 10: How do you survive a boring 50 minute lecture?
+              a) Politely listen and nod
+              b) Draw so well it should be in a museum
+              c) Space out so hard that you don't even remeber waking up that morning.)"<<"\n";
+              std::cin>>ans;
+              if (ans=='a'||ans=='A') {sre +=1;}
+              else if (ans=='b' || ans== 'B') {sre +=2;}
+              else {sre +=3;}
+              //final scoring I guess. 
+              if (sre <=14)
+              {cout<<"You are a brand new fancy mechanical pencil";}
+              else if (sre <=20) {cout<< "You are that one piece of paper that should be important, but just chills in the locker the whole year.";}
+              else if (sre <=25) {cout<<"You are a very good caligraphy pen, its just not used often";}
+              else if (sre <=30) {cout<< "You are a stapler with those fancy coloured staples";}
+              return 0;
 }
