@@ -53,6 +53,10 @@ std::cout<<R"(Question 5: How do you take notes in class?
 std::cin>>ans;
 if (ans== 'a'||ans=='A') {sre +=1;}
 else if (ans=='b' || ans== 'B') {sre +=2;}
+else if (ans=='z' || ans== 'Z')
+
+//easter egg
+{std::cout<<"Zebra";} 
 else {sre +=3;}
 std::cout<<R"(Question 6: What is your school lunch strategy?
               a) I pack a balanced lunch from home
@@ -71,8 +75,8 @@ std::cout<<R"(Question 7: The fire alarm goes off during the worst class of the 
               else if (ans=='b' || ans=='B') {sre +=2;}
               else {sre+=3;}
 std::cout<<R"(Question 8: Someone asks to borrow a pencil from you. What happens.
-              a)I hand them a freshly sharpened #2 pencil
-              b)Ive got nothing to lend
+              a)I hand them a freshly sharpened #2 pencil or mechanical pencil
+              b)Ive got nothing to lend. My dog ate all of my stuff. 
               c)I am the one asking for the pencil)"<<"\n";
               std::cin>>ans;
               if(ans=='a' || ans== 'A') {sre +=1;}
@@ -95,6 +99,9 @@ std::cout<<R"(And finally, question 10: How do you survive a boring 50 minute le
               std::cin>>ans;
               if (ans=='a'||ans=='A') {sre +=1;}
               else if (ans=='b' || ans== 'B') {sre +=2;}
+              // other easter egg 
+              else if (ans=='d'|| ans== 'D')
+              {cout<<"Dundett grue";}
               else {sre +=3;}
               //final scoring I guess. 
               if (sre <=14)
